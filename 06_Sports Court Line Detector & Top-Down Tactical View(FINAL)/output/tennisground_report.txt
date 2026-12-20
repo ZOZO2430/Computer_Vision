@@ -1,0 +1,8 @@
+tennisground.jpeg: court corners (px) [[509, 281], [371, 192], [273, 208], [358, 306]] (1/4 edges snapped to painted lines)
+  mean distance from template lines to painted lines: 2.9 px (corners only) -> 2.1 px (after chamfer refinement)
+  line agreement: 25% -> 49% of the template's line pixels fall on detected white paint
+  players: 4 (positions from tennisground_points.csv)
+    P1 (dark kit) at (17.00 m along, 8.70 m across)
+    P2 (red/black kit) at (19.00 m along, 5.56 m across)
+    P3 (white kit) at (14.77 m along, 7.20 m across)
+    P4 (green shirt) at (19.08 m along, 4.38 m across)
