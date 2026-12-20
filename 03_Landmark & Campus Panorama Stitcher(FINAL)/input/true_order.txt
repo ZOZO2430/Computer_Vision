@@ -1,0 +1,7 @@
+left-to-right order of the original set (boat1..6):
+boat1 = shot_B
+boat2 = shot_F
+boat3 = shot_D
+boat4 = shot_A
+boat5 = shot_E
+boat6 = shot_C

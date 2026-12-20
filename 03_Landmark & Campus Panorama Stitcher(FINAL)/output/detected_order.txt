@@ -1,0 +1,6 @@
+shot_B.jpg
+shot_F.jpg
+shot_D.jpg
+shot_A.jpg
+shot_E.jpg
+shot_C.jpg
