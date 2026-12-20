@@ -1,4 +1,4 @@
-# CSE5635 Computer Vision: Capstone & Portfolio Projects
+# CSE5635 Computer Vision Projects
 
 Ten computer-vision projects from the CSE5635 Capstone & Portfolio Project Catalog. Each one is a
 complete classical pipeline written in Python with OpenCV and NumPy.
