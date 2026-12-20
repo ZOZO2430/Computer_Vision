@@ -1,0 +1,7 @@
+chessboard calibration (calibration): 13/13 boards used, RMS reprojection error 0.409 px, image 640x480
+  fx=536.5 fy=536.4 cx=342.4 cy=235.5  k1,k2,p1,p2 = [-0.2786, 0.0672, 0.0018, -0.0003]
+video camera intrinsics from camera_fdcl.yml: fx=1679.4 fy=1677.2
+video aruco_board.mp4: 270 frames, markers found in 270 frames, 2064 marker poses (DICT_ARUCO_ORIGINAL, marker size 0.04 m)
+  detections per id: 0:270, 1:257, 2:270, 3:270, 4:224, 5:246, 6:261, 7:264, 1023:2
+  corner reprojection error after solvePnP: mean 0.30 px, 95th percentile 0.61 px
+  note: the printed marker size in the demo video is not documented, so the translations in pose_log.csv are scaled by the assumed 4 cm
