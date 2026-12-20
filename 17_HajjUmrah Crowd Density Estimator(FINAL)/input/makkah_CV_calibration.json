@@ -1,0 +1,79 @@
+{
+  "note": "Measured by eye on the 329x403 photo. Scale refs: the Kaaba's front corner is about 81 px tall at floor level y=294 and the Kaaba is 13.1 m high; standing people near the bottom are about 32 px tall at y~389 (assumed 1.7 m). Depth foreshortening: the crowd ring around the Kaaba is roughly circular on the ground but about 315 px wide and 76 px deep in the photo; 0.30 is a rounded estimate.",
+  "scale_refs": [
+    {
+      "y": 294,
+      "px_per_m": 6.2,
+      "what": "Kaaba height 13.1 m = 81 px"
+    },
+    {
+      "y": 389,
+      "px_per_m": 18.6,
+      "what": "people ~1.7 m tall = 32 px"
+    }
+  ],
+  "depth_foreshortening": 0.3,
+  "roi": [
+    [
+      0,
+      262
+    ],
+    [
+      114,
+      262
+    ],
+    [
+      114,
+      300
+    ],
+    [
+      184,
+      300
+    ],
+    [
+      218,
+      295
+    ],
+    [
+      218,
+      262
+    ],
+    [
+      329,
+      262
+    ],
+    [
+      329,
+      403
+    ],
+    [
+      0,
+      403
+    ]
+  ],
+  "exclude": [
+    [
+      [
+        222,
+        280
+      ],
+      [
+        240,
+        280
+      ],
+      [
+        240,
+        300
+      ],
+      [
+        222,
+        300
+      ]
+    ]
+  ],
+  "validation_strip": {
+    "y_from": 340,
+    "people": 36,
+    "note": "people whose heads are below row 340, counted by eye on a 4x enlargement"
+  }
+}

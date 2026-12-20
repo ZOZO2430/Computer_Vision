@@ -1,0 +1,7 @@
+makkah_CV.jpg: single photo
+  scale model: px/m = 0.131 * (y - 247), depth foreshortening 0.30
+  floor area in view (ROI): ~2,877 m^2
+  heads detected: 766
+  mean density 0.27 p/m^2 over the floor in view, peak countable cell 0.3 p/m^2, cells caution 0, overcrowded 0
+  cells too far to count (head < 2.5 px, hatched): 33 - the densest ring around the Kaaba is in this zone, so its density is NOT measured here
+  validation (rows y >= 340): detected 42, counted by eye 36 -> error +6 (+17%)
