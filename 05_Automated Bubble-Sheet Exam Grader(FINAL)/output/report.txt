@@ -1,0 +1,7 @@
+answer key: NONE supplied - PROVISIONAL key = most common answer per question in each batch (scores below are agreement with the group, not real marks). Add input/answer_key.csv for real grading.
+photos: 10, sheets read: 35, questions read: 695
+flags: CUT-OFF 15, MULTIPLE 5, FAINT 1
+batch 'bubble_sheet_07_composite': 10 sheets, mean 6.0/19
+batch 'bubble_sheet_08_composite': 9 sheets, mean 6.4/19
+batch 'bubble_sheet_09_composite': 9 sheets, mean 7.8/23
+batch 'single-sheet photos': 7 sheets, mean 7.6/18
