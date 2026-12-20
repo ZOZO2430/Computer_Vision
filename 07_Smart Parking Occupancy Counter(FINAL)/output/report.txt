@@ -1,0 +1,7 @@
+video: parking_lot_1.mp4, 2247 frames at 15 fps (150 s), 12 bays
+thresholds: edge density 0.092 + grey std 26.5 (Otsu, no empty-lot frame)
+mean occupancy 42%, min 25%, max 75%
+bay state changes after smoothing: 49
+per bay, share of time occupied: 0:42%, 1:1%, 2:21%, 3:2%, 4:15%, 5:15%, 6:6%, 7:100%, 8:15%, 9:100%, 10:85%, 11:100%
+accuracy vs 8 hand-labelled frames (96 bay labels): 84.4%
+  per bay: 0:100%, 1:100%, 2:100%, 3:88%, 4:62%, 5:75%, 6:88%, 7:100%, 8:25%, 9:100%, 10:75%, 11:100%
